@@ -20,3 +20,6 @@ Here are some ideas to get you started:
     <img src="https://leetcard.jacoblin.cool/Yashraj_Das?theme=dark&font=Fira_Code&ext=contest&border=0&radius=10" alt="LeetCode Contest Stats" />
   </a>
 </p>
+<!-- DSA_TIP:START -->
+*Daily C++ & DSA tip will update automatically every 24 hours.*
+<!-- DSA_TIP:END -->
