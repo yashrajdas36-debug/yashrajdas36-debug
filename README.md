@@ -16,7 +16,7 @@ Here are some ideas to get you started:
 -->
 [![Typing SVG](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&pause=1000&color=58A6FF&center=true&vCenter=true&width=600&lines=Hi!+This+is+Yashraj+Das;ECE+Undergrad+%40+NIT+Silchar;C%2B%2B+%26+DSA+Enthusiast;Competitive+Programming;Bridging+Silicon+and+Software)](https://git.io/typing-svg)
 <p align="center">
-  <a href="https://leetcode.com/u/YRD_88/">
-    <img src="https://leetcard.jacoblin.cool/YOUR_LEETCODE_USERNAME?theme=dark&font=Fira_Code&ext=contest&border=0&radius=10" alt="LeetCode Contest Stats" />
+  <a href="https://leetcode.com/u/Yashraj_Das/">
+    <img src="https://leetcard.jacoblin.cool/Yashraj_Das?theme=dark&font=Fira_Code&ext=contest&border=0&radius=10" alt="LeetCode Contest Stats" />
   </a>
 </p>
