@@ -1,4 +1,4 @@
-## Hi there 👋
+Hope you are doing good buddy :)
 
 <!--
 **yashrajdas36-debug/yashrajdas36-debug** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
